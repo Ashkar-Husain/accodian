@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accordion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body>
+  <div class="container2">
+    <div class="main">
+      <div class="heading">
+        <h2>
+          Accordion Using JavaScript
+          <span data-bs-toggle="modal" data-bs-target="#accordionModal"><i class="fa fa-plus"></i></span>
+        </h2>
+      </div>
+      <div class="accordions">
+        
+
+    
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- Modal -->
+  <div class="modal fade" id="accordionModal" tabindex="-1" aria-labelledby="accordionModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="accordionModalLabel">Create a new accordion</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-sm-12 mb-3">
+              <label for="title">Title<span class="error">*</span></label>
+              <input type="text" class="form-control" id="title" placeholder="Write a title...">
+              <div id="title_error" class="error"></div>
+            </div>
+
+            <div class="col-sm-12 mb-3">
+              <label for="description">Description</label>
+              <textarea  class="form-control" id="description" rows="5" placeholder="Write a description..."></textarea>
+              <div id="description_error" class="error"></div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" onclick="createNewAccordion()" class="btn btn-primary">Submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

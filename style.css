@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container2{
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(243, 161, 89);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main{
+    width: 40%;
+    min-width: 300px;
+    padding: 30px 20px;
+    background-color: #fff;
+    border-radius: 6px;
+
+}
+
+.heading{
+    margin-bottom: 30px;    
+}
+
+.accordion{
+    width: 100%;
+    background-color: aliceblue;
+    margin-bottom: 20px;
+    /* padding: 10px; */
+}
+
+.accordion h4{
+    width: 100%;
+    background-color: gray;
+    color: #ffff;
+    border-radius: 4px;
+    padding: 15px;
+}
+
+.accordion h4 span{
+    float: right;
+    cursor: pointer;
+}
+
+.accordion .para{
+    padding: 15px;
+    border-radius: 4px;
+    display: none;
+}
+
+.accordion .para.active{
+    display: block;
+}
+
+h2 span{
+    float: right;
+    margin-right: 10px;
+    background-color: black;
+    color: #ffff;
+    padding: 6px 13px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.error{
+    color: red;
+}
